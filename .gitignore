@@ -1,0 +1,41 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Abaqus generated files
+*.odb
+*.dat
+*.msg
+*.sta
+*.144
+*.023
+*.res
+*.prt
+*.com
+*.sim
+*.log
+*.lck
+*.fil
+*.stt
+*.pac
+abaqus.rpy
+abaqus_*
+
+# Do not upload large intermediate INP files
+SENT_Fatigue_UEL*.inp
+Job-*.inp
+debug_UEL.inp
+
+# Exception (you may want to manually commit the base source INP and Output examples if needed)
+!SENT_Fatigue_UEL2.inp
